@@ -15,7 +15,7 @@ classifiers = [
   "Programming Language :: Python :: 3.14",
   "Programming Language :: Python :: 3",
 ]
-requires-python = ">=3.14.0"
+requires-python = ">=3.14.2"
 dependencies = [] # Use dev for all dependencies
 
 [project.urls]
@@ -33,7 +33,6 @@ dev = [
     "pytest",
     "pytest-asyncio",
     "pytest-cov",
-    "pytest-homeassistant-custom-component",
     "ruff",
     "syrupy",
 ]
@@ -82,7 +81,9 @@ ignore = [
   "RUF012", # Broken rule in some cases
 
   # Project preference
+  "CPY001", # Missing copyright notice
   "ERA001",  # Found commented-out code
+  "PLR0917", # Too many positional arguments
   "RUF001", # String contains ambiguous character
   "S101",   # Use of assert detected
   "TC001",  # Move application import into type checking
